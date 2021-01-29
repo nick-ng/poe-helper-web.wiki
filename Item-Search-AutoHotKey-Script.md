@@ -1,4 +1,4 @@
-This is an AutoHotKey script and two functions that help you use the item search feature from the game.
+This is an AutoHotKey script and two functions that help you use the item search feature.
 
 The two functions convert the clipboard contents to a URL encoded string.
 
